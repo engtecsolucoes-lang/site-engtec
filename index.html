@@ -14,11 +14,15 @@
 <meta property="og:url" content="https://www.engtecsolucoes.com.br/">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#0d2a52">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d2a52'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' fill='%2330a46c' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/logo-192.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:image" content="https://www.engtecsolucoes.com.br/assets/og-engtec.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"Engtec Soluções","alternateName":"Engtec","url":"https://www.engtecsolucoes.com.br/"},
-{"@type":"LocalBusiness","name":"Engtec Soluções","description":"Energia solar fotovoltaica em Sorocaba/SP: projeto, homologação e instalação. Projetos elétricos, laudos técnicos e manutenção industrial.","url":"https://www.engtecsolucoes.com.br/","telephone":"+55 15 98171-5959","email":"rafaelferreira@engtecsolucoes.com.br","address":{"@type":"PostalAddress","streetAddress":"Rua João Valentino Joel, 755 – Casa B, Vila Hortência","addressLocality":"Sorocaba","addressRegion":"SP","postalCode":"18020-286","addressCountry":"BR"},"areaServed":"Sorocaba e região"}
+{"@type":"LocalBusiness","name":"Engtec Soluções","logo":"https://www.engtecsolucoes.com.br/assets/logo-512.png","image":"https://www.engtecsolucoes.com.br/assets/og-engtec.jpg","description":"Energia solar fotovoltaica em Sorocaba/SP: projeto, homologação e instalação. Projetos elétricos, laudos técnicos e manutenção industrial.","url":"https://www.engtecsolucoes.com.br/","telephone":"+55 15 98171-5959","email":"rafaelferreira@engtecsolucoes.com.br","address":{"@type":"PostalAddress","streetAddress":"Rua João Valentino Joel, 755 – Casa B, Vila Hortência","addressLocality":"Sorocaba","addressRegion":"SP","postalCode":"18020-286","addressCountry":"BR"},"areaServed":"Sorocaba e região"}
 ]}
 </script>
 <style>/*
@@ -199,6 +203,12 @@ h1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;font-weight:700}
 .site-footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:40px 0;font-size:.9rem}
 .site-footer .container{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
 
+.logo{display:inline-flex;align-items:center;gap:.6rem}
+.logo .logo-img{width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,255,255,.15)}
+.site-footer .logo .logo-img{width:40px;height:40px}
+.contact-logo{width:96px;height:96px;border-radius:50%;margin-bottom:1.2rem;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
+@media (max-width:600px){.logo{font-size:1rem}.logo .logo-img{width:40px;height:40px}}
+
 /* WhatsApp flutuante */
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:.2s}
 .wa-float:hover{transform:scale(1.08)}
@@ -239,8 +249,8 @@ h1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;font-weight:700}
 
 <header class="site-header">
 	<div class="container">
-		<a class="logo" href="/">
-			ENGTEC <span>SOLUÇÕES</span>		</a>
+		<a class="logo" href="/" aria-label="Engtec Soluções - início">
+			<img class="logo-img" src="/assets/logo-96.png" width="48" height="48" alt="Logo Engtec"> ENGTEC <span>SOLUÇÕES</span>		</a>
 		<nav class="nav" id="nav" aria-label="Menu principal">
 			<ul><li><a href="/#inicio">Início</a></li><li><a href="/#vantagens">Vantagens</a></li><li><a href="/#como-funciona">Como Funciona</a></li><li><a href="/#simulador">Simulador</a></li><li><a href="/#servicos">Outros Serviços</a></li><li><a href="/#contato">Contato</a></li></ul>		</nav>
 		<div class="header-cta">
@@ -514,6 +524,7 @@ h1,h2,h3,h4{font-family:var(--font-head);line-height:1.2;font-weight:700}
 		</div>
 		<div class="contact-grid">
 			<div class="contact-info">
+				<img class="contact-logo" src="/assets/logo-192.png" width="96" height="96" alt="Logo Engtec Soluções" loading="lazy">
 				<h3>Engtec Soluções</h3>
 				<div class="contact-item"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><a href="https://www.google.com/maps/dir/?api=1&destination=Rua%20Jo%C3%A3o%20Valentino%20Joel%2C%20755%20%E2%80%93%20Casa%20B%2C%20Vila%20Hort%C3%AAncia%20%E2%80%93%20Sorocaba%2FSP%2C%20CEP%2018020-286" target="_blank" rel="noopener" title="Abrir no Google Maps">Rua João Valentino Joel, 755 – Casa B<br />
 Vila Hortência – Sorocaba/SP<br />
@@ -537,7 +548,7 @@ CEP 18020-286</a></div>
 
 <footer class="site-footer">
 	<div class="container">
-		<div class="logo">ENGTEC <span>SOLUÇÕES</span></div>
+		<div class="logo"><img class="logo-img" src="/assets/logo-96.png" width="40" height="40" alt="" loading="lazy"> ENGTEC <span>SOLUÇÕES</span></div>
 		<div>© 2026 Engtec Soluções. Todos os direitos reservados.</div>
 	</div>
 </footer>
